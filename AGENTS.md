@@ -1,3 +1,5 @@
+Global rules: also follow ~/agents/AGENTS.md (Johnny's shared rules for all agents).
+
 # AGENTS.md
 
 Stream is an MPC effect plugin. On the Akai MPC it copies one track and sends that copy over the USB cable to a small Mac helper. The helper plays the copy into BlackHole 64ch so a DAW can record one stereo pair per track. The track on the MPC keeps playing at full level. Stream is listed in the sd88me MPC plugin catalogue.
