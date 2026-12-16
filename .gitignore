@@ -1,4 +1,5 @@
 .DS_Store
 vst/build/
+dist/
 mac/play
 mac/Stream.app/

@@ -21,6 +21,8 @@ The packet is little endian, sent to `192.168.2.1` port `47703`: `'T'`, pair byt
 
 ## Build and test
 
+Stream 1.1.0 builds for Gen1 from Open MPC `7f795bd079d4a6fe8564cb3ea9341fea512f6880`. That revision reproduces the released 1.0.1 skin.
+
 Plugin check, from the repo root. This compiles the `STREAM_TEST` program at the bottom of `src/stream.c`:
 
 ```

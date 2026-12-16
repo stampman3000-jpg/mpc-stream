@@ -42,6 +42,8 @@ In Ableton, set the input to **BlackHole 64ch** (not BlackHole 2ch) and arm the 
 
 ## On the MPC
 
+Stream 1.1.0 uses larger Level and Pair captions and builds for Gen1.
+
 This is an effect, not an instrument. Level changes only the copy. The track on the MPC stays full.
 
 Build with [mpc-vst-plugins](https://github.com/sd88me/mpc-vst-plugins):
